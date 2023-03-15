@@ -1,5 +1,8 @@
 Documentation for outputs to be parsed from NPcore to Pmetrics
 
+### posterior.csv
+Contains the posterior support points for each individual.
+Each line contains, in order of subject number by first appearance, the support points.
 
 ### postMeanX.csv
 Contains the individual, posterior predictions for the weighted mean of the support points.
